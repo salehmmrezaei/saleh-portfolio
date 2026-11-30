@@ -1,18 +1,49 @@
+import type { NotebookDocument, NotebookItem } from './notebook.js';
+
 export interface ProjectDetails {
   slug: string;
   category: string;
   year: string;
   overview: string;
   problem: string;
-  pipeline: string[] | PipelineStage[];
+  pipeline?: string[] | PipelineStage[];
+  subtitle?: string;
+  cardDescription?: string;
+  introduction?: string[];
+  status?: string;
+  statusDetail?: string;
+  technologyNote?: string;
+  sourceCodeUrl?: string;
   role?: string;
   coreStack?: string[];
   type?: string;
   liveDemoUrl?: string;
   liveDemoNote?: string;
-  stack: Record<string, StackGroup>;
-  challenges: string[] | ChallengeCaseStudy[];
-  outcomes: string[];
+  stack?: Record<string, StackGroup>;
+  challenges?: string[] | ChallengeCaseStudy[];
+  outcomes?: string[];
+  objectives?: string[];
+  approach?: {
+    description: string;
+    steps: string[];
+    philosophy: string;
+  };
+  notebook?: {
+    title: string;
+    subtitle: string;
+    description: string;
+    items: NotebookItem[];
+    documents?: NotebookDocument[];
+  };
+  exploration?: {
+    questions: string[];
+    principle: string;
+  };
+  roadmap?: {
+    current: string[];
+    upcoming: string[];
+    note: string;
+  };
 }
 
 export interface PipelineStage {
@@ -36,8 +67,145 @@ export function slugify(value: string) {
 }
 
 export const projectDetails: Record<string, ProjectDetails> = {
+  'finagent-ai': {
+    slug: 'finagent-ai',
+    category: 'Agentic AI & Financial Technology',
+    year: '2026',
+    role: 'AI Engineer & System Designer',
+    type: 'Independent Engineering Project',
+    subtitle: 'Intelligent Financial Application Processing',
+    status: 'In Development',
+    statusDetail: 'System Design & Architecture',
+    technologyNote: 'Proposed direction · under evaluation',
+    sourceCodeUrl: 'https://github.com/salehmmrezaei/finagent-ai',
+    coreStack: ['Agentic AI', 'Multi-Agent Systems', 'LangGraph', 'Amazon Bedrock', 'AWS', 'Workflow Orchestration', 'Document Intelligence', 'RAG'],
+    cardDescription: 'An intelligent financial application processing platform exploring multi-agent AI, document intelligence and cloud-based workflow automation to streamline financial operations.',
+    overview: 'FinAgent AI is an ongoing personal engineering project exploring how agentic AI and intelligent automation can transform document-intensive financial processes.',
+    introduction: [
+      'The project focuses on customer interaction, document understanding, information verification and application preparation while maintaining reliability, transparency and human oversight.',
+      'I am currently working on business domain analysis, requirements engineering, system architecture, technology evaluation and implementation planning. Implementation and deployment are future phases.',
+    ],
+    problem: 'Financial institutions manage complex workflows involving customer communication, document collection, information verification and application preparation. Information is often incomplete, inconsistent or distributed across multiple documents.\nFinAgent AI explores how intelligent automation can reduce repetitive administrative work and help financial professionals prepare complete, reliable applications for human review.',
+    objectives: [
+      'Operational efficiency',
+      'Reduced administrative workload',
+      'Improved information accuracy',
+      'Reliable application processing',
+      'Transparency and human oversight',
+    ],
+    approach: {
+      description: 'My approach begins with understanding the business domain rather than immediately selecting technologies. I study the operational challenges, analyze functional and non-functional requirements, define the problem and decompose it into manageable engineering components. I then explore architectural alternatives, evaluate technologies and consider their trade-offs before moving toward implementation.',
+      steps: ['Business understanding', 'Requirements analysis', 'Problem decomposition', 'System design', 'Technology evaluation', 'Implementation planning'],
+      philosophy: 'Understand the business. Define the problem. Design the right solution.',
+    },
+    notebook: {
+      title: 'Behind the Architecture',
+      subtitle: 'My Engineering Notebook',
+      description: 'Every engineering project begins with questions, exploration and design decisions. These working notes capture my ongoing process of understanding the financial domain, analyzing requirements, exploring architectural alternatives and planning the development of FinAgent AI.',
+      // Original photographs, in notebook order. Dates are omitted because the pages are undated.
+      items: [
+        {
+          id: 'business-overview',
+          src: '/projects/finagent-ai/notes/finagent-1.jpeg',
+          title: 'Business problem & project requirements',
+          description: 'Initial problem framing: document-intensive loan workflows, project objectives and functional requirements.',
+          category: 'Business Analysis',
+          alt: 'Handwritten FinAgent AI overview, loan-processing challenges, project objectives and initial functional requirements.',
+          width: 1174,
+          height: 1280,
+        },
+        {
+          id: 'requirements-inputs-outputs',
+          src: '/projects/finagent-ai/notes/finagent-2.jpeg',
+          title: 'Requirements, inputs & outputs',
+          description: 'Functional and non-functional requirements, expected inputs and outputs, and escalation to human review.',
+          category: 'Requirements Engineering',
+          alt: 'Notebook page listing application requirements, reliability and privacy considerations, system inputs and intended outputs.',
+          width: 1027,
+          height: 1280,
+        },
+        {
+          id: 'architecture-boundaries',
+          src: '/projects/finagent-ai/notes/finagent-3.jpeg',
+          title: 'Architecture & decision boundaries',
+          description: 'A proposed layered architecture separating AI intelligence, deterministic workflow control and human authority.',
+          category: 'System Design',
+          alt: 'Handwritten architectural principles and a layered sketch of interfaces, workflow control, AI intelligence, data and integrations.',
+          width: 1054,
+          height: 1280,
+        },
+        {
+          id: 'engineering-decomposition',
+          src: '/projects/finagent-ai/notes/finagent-4.jpeg',
+          title: 'Engineering principles & decomposition',
+          description: 'Breaking the problem into responsibilities, guided by modularity, reliability, evidence and human oversight.',
+          category: 'Problem Decomposition',
+          alt: 'Notebook page explaining engineering principles and decomposing FinAgent into communication, documents, verification, orchestration and human review.',
+          width: 1031,
+          height: 1280,
+        },
+        {
+          id: 'agent-responsibilities',
+          src: '/projects/finagent-ai/notes/finagent-5.jpeg',
+          title: 'Choosing where agents belong',
+          description: 'Exploring when to use deterministic software, ML, LLMs and agents, with candidate responsibilities for FinAgent AI.',
+          category: 'Multi-Agent Architecture',
+          alt: 'Handwritten comparison of software, ML and AI agents, an agent loop sketch, and proposed customer, document, verification, policy and reporting roles.',
+          width: 962,
+          height: 1280,
+        },
+        {
+          id: 'workflow-model-selection',
+          src: '/projects/finagent-ai/notes/finagent-6.jpeg',
+          title: 'Workflow & model evaluation',
+          description: 'An end-to-end application scenario alongside model-selection criteria, routing, cascading and gateway responsibilities.',
+          category: 'Technology Exploration',
+          alt: 'Notebook page mapping a proposed application workflow to engineering patterns and examining model selection, routing, cascading and gateways.',
+          width: 1026,
+          height: 1280,
+        },
+        {
+          id: 'memory-tool-calling',
+          src: '/projects/finagent-ai/notes/finagent-7.jpeg',
+          title: 'Agent memory & controlled tool calls',
+          description: 'Memory types, context-management trade-offs and a tool-calling flow validated and executed by the backend.',
+          category: 'Multi-Agent Architecture',
+          alt: 'Handwritten notes on agent memory and context strategies, followed by a tool-calling flow with backend schema, permission and business-rule validation.',
+          width: 1080,
+          height: 1280,
+        },
+        {
+          id: 'aws-architecture-exploration',
+          src: '/projects/finagent-ai/notes/finagent-8.jpeg',
+          title: 'Exploring an AWS architecture',
+          description: 'An AWS service map and reference architecture under consideration for future implementation and deployment.',
+          category: 'Technology Exploration',
+          alt: 'Notebook page listing AWS services and sketching a candidate architecture with API Gateway, ECS, RDS, S3, Step Functions, Bedrock and security controls.',
+          width: 1012,
+          height: 1280,
+        },
+      ],
+    },
+    exploration: {
+      questions: [
+        'Where can AI provide genuine business value?',
+        'Which responsibilities should remain deterministic?',
+        'How should specialized AI agents collaborate?',
+        'How can reliability and scalability be balanced with architectural simplicity?',
+        'Which technologies best fit the business requirements?',
+        'How can human oversight be incorporated into intelligent workflows?',
+      ],
+      principle: 'AI should provide intelligence. Deterministic software should provide control. Humans should retain decision-making authority.',
+    },
+    roadmap: {
+      current: ['Business domain exploration', 'Requirements analysis', 'System design and architectural planning'],
+      upcoming: ['Technology evaluation and experimentation', 'Prototype development', 'System implementation', 'Testing and evaluation', 'AWS deployment'],
+      note: 'FinAgent AI is an evolving engineering project. Its architecture and implementation will continue to be refined through research, experimentation and practical development.',
+    },
+  },
   'mediflow-ai': {
     slug: 'mediflow-ai',
+    sourceCodeUrl: 'https://github.com/salehmmrezaei/mediflow-ai',
     category: 'Serverless Healthcare AI Workflow Platform',
     year: '2026',
     role: 'AI / Full-Stack Engineer',
@@ -115,6 +283,7 @@ export const projectDetails: Record<string, ProjectDetails> = {
   },
   'repopilot-ai': {
     slug: 'repopilot-ai',
+    sourceCodeUrl: 'https://github.com/salehmmrezaei/repopilot-ai',
     category: 'AI Developer tooling',
     year: '2026',
     role: 'AI / Full-Stack Engineer',
@@ -186,6 +355,7 @@ export const projectDetails: Record<string, ProjectDetails> = {
   },
   'ai-rental-agent': {
     slug: 'ai-rental-agent',
+    sourceCodeUrl: 'https://github.com/salehmmrezaei/ai-rental-agent',
     category: 'AI-Assisted Rental Platform',
     year: '2026',
     role: 'AI / Full-Stack Engineer',
@@ -264,6 +434,7 @@ export const projectDetails: Record<string, ProjectDetails> = {
   },
   'voice-notes-ai': {
   slug: 'voice-notes-ai',
+  sourceCodeUrl: 'https://github.com/salehmmrezaei/voice-notes-ai',
   category: 'AI application',
   year: '2026',
   role: 'AI / Full-Stack Engineer',
@@ -394,6 +565,7 @@ export const projectDetails: Record<string, ProjectDetails> = {
 },
 'disagreement-aware-sexism-detection': {
   slug: 'disagreement-aware-sexism-detection',
+  sourceCodeUrl: 'https://github.com/salehmmrezaei/disagreement-aware-sexism-detection',
   category: 'Multilingual NLP',
   year: '2023',
   role: 'NLP / Machine Learning Engineer',
@@ -520,6 +692,7 @@ export const projectDetails: Record<string, ProjectDetails> = {
 },
 'reinforcement-learning-lab': {
   slug: 'reinforcement-learning-lab',
+  sourceCodeUrl: 'https://github.com/salehmmrezaei/reinforcement-learning-lab',
 
   category: 'Reinforcement Learning',
 
@@ -687,6 +860,7 @@ export const projectDetails: Record<string, ProjectDetails> = {
 },
 'time-series-forecasting': {
   slug: 'time-series-forecasting',
+  sourceCodeUrl: 'https://github.com/salehmmrezaei/time-series-forecasting',
 
   category: 'Time-Series Forecasting',
 
@@ -851,6 +1025,7 @@ export const projectDetails: Record<string, ProjectDetails> = {
 },
 'news-popularity-prediction': {
   slug: 'news-popularity-prediction',
+  sourceCodeUrl: 'https://github.com/salehmmrezaei/news-popularity-prediction',
 
   category: 'Big Data Analytics',
 

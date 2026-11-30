@@ -15,14 +15,14 @@ import { ChatWidget } from './components/ChatWidget';
 
 function App() {
   const { projects, experiences, skills, status } = usePortfolioData();
-  const [projectSlug, setProjectSlug] = useState(() => window.location.pathname.match(/^\/projects\/([^/]+)$/)?.[1]);
+  const [projectSlug, setProjectSlug] = useState(() => window.location.pathname.match(/^\/projects\/([^/]+)\/?$/)?.[1]);
   const projectCatalog = projects;
   const selectedProject = projectSlug
     ? projectCatalog.find((project) => slugify(project.name) === projectSlug)
     : undefined;
 
   useEffect(() => {
-    const onPopState = () => setProjectSlug(window.location.pathname.match(/^\/projects\/([^/]+)$/)?.[1]);
+    const onPopState = () => setProjectSlug(window.location.pathname.match(/^\/projects\/([^/]+)\/?$/)?.[1]);
     window.addEventListener('popstate', onPopState);
     return () => window.removeEventListener('popstate', onPopState);
   }, []);
@@ -66,9 +66,17 @@ function App() {
           }
           canonicalPath={`/projects/${projectSlug}`}
           type="article"
+          project={details ? {
+            name: selectedProject.name,
+            year: details.year,
+            keywords: details.coreStack,
+            status: details.status,
+            statusDetail: details.statusDetail,
+          } : undefined}
         />
 
         <ProjectDetail
+          key={projectSlug}
           project={selectedProject}
           projectIndex={selectedIndex}
           projects={projectCatalog}

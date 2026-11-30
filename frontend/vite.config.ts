@@ -10,6 +10,7 @@ const SITE_URL = 'https://salehmmrezaei.com';
 const IMAGE_URL = `${SITE_URL}/saleh-rezaei.png`;
 
 const projectNameBySlug: Record<string, string> = {
+  'finagent-ai': 'FinAgent AI',
   'mediflow-ai': 'MediFlow AI',
   'repopilot-ai': 'RepoPilot AI',
   'ai-rental-agent': 'AI Rental Agent',
@@ -131,6 +132,11 @@ function projectSeoPagesPlugin() {
               },
               dateCreated: details.year,
               keywords: details.coreStack ?? [],
+              ...(details.status && {
+                creativeWorkStatus: details.statusDetail
+                  ? `${details.status} — ${details.statusDetail}`
+                  : details.status,
+              }),
             },
           ],
         };

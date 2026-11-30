@@ -2,8 +2,11 @@ export interface Project {
   id: number;
   name: string;
   skills: string[];
-  url: string;
+  url?: string;
   description: string[];
+  status?: string;
+  category?: string;
+  year?: string;
 }
 
 export interface Experience {

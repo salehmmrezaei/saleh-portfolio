@@ -307,6 +307,7 @@ def _project_overview(
         "year",
         "repository_created",
         "type",
+        "status",
         "overview",
         "keywords",
     ):
