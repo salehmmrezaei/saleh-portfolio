@@ -1,6 +1,85 @@
 """Repository-grounded portfolio chatbot context; audit notes are outside this module."""
 
 PROJECT_KNOWLEDGE = {
+    "finagent-ai": {
+        "title": "FinAgent AI",
+        "repository_created": "2026-11-29",
+        "aliases": ["FinAgent", "FinAgent AI", "finagent-ai", "Fin Agent AI"],
+        "keywords": ["financial application processing", "loan application preparation", "financial technology", "business domain analysis", "requirements engineering", "system design", "agentic AI", "multi-agent systems", "document intelligence", "workflow orchestration", "LangGraph", "Amazon Bedrock", "AWS", "RAG"],
+        "role": "AI Engineer & System Designer; Saleh's independent personal engineering project.",
+        "year": "2026",
+        "type": "Independent Engineering Project — Agentic AI & Financial Technology",
+        "status": "In Development — System Design & Architecture; design and pre-implementation phase.",
+        "overview": (
+            "FinAgent AI is an ongoing independent engineering project exploring intelligent "
+            "financial application processing. Saleh is currently working on business domain "
+            "analysis, requirements engineering, problem decomposition, system architecture, "
+            "technology exploration and implementation planning. Proposed capabilities cover "
+            "customer interaction, document understanding, information verification and "
+            "application preparation with transparency and human oversight. This is not a "
+            "completed or deployed financial application. LangGraph, Amazon Bedrock, AWS Step "
+            "Functions, multi-agent systems and RAG are proposed directions requiring evaluation, "
+            "not implemented capabilities. The system is intended to prepare applications for "
+            "authorized human review; it must not approve or reject loans or make autonomous "
+            "lending decisions. There are no achieved performance metrics or regulatory "
+            "compliance claims."
+        ),
+        "public_links": {
+            "source_code": "https://github.com/salehmmrezaei/finagent-ai",
+            "portfolio_details": "https://salehmmrezaei.com/projects/finagent-ai",
+            "demo_availability": "No live demo is available. FinAgent AI is in the design and pre-implementation phase; the repository is not evidence of a completed application.",
+        },
+        "problem": (
+            "Financial institutions handle customer communication, document collection, information "
+            "verification and application preparation, often with incomplete or inconsistent "
+            "information spread across documents. FinAgent AI explores reducing repetitive "
+            "administrative work and improving completeness, accuracy, efficiency and reliability. "
+            "These are intended business objectives, not measured or achieved outcomes."
+        ),
+        "architecture": (
+            "The proposed design separates AI intelligence from deterministic business control "
+            "and human decision authority. Specialized, bounded agents are candidates for language "
+            "understanding, document interpretation and ambiguous investigations. Conventional "
+            "software would enforce permissions, calculations, state transitions and completeness "
+            "rules. Durable business workflows and short agent executions are separate concerns. "
+            "These are architectural hypotheses under exploration, not an implemented system."
+        ),
+        "stack": {
+            "Proposed AI direction": {
+                "technologies": ["Agentic AI", "Multi-Agent Systems", "LangGraph", "Amazon Bedrock", "Document Intelligence", "RAG"],
+                "role": "Candidates for future evaluation and experimentation; no completed integrations or model benchmarks are claimed.",
+            },
+            "Proposed workflow and cloud direction": {
+                "technologies": ["AWS", "Workflow Orchestration", "AWS Step Functions"],
+                "role": "Proposed architectural direction for controlled, durable workflows and eventual AWS deployment; not already deployed or implemented.",
+            },
+        },
+        "engineering_details": [
+            "Methodology: business understanding, requirements analysis, problem decomposition, system design, technology evaluation and implementation planning.",
+            "Engineering philosophy: Understand the business. Define the problem. Design the right solution.",
+            "Core principle: AI should provide intelligence. Deterministic software should provide control. Humans should retain decision-making authority.",
+            "Current focus: business domain exploration, requirements analysis, system design and architectural planning.",
+            "Upcoming work: technology evaluation and experimentation, prototype development, system implementation, testing and evaluation, then AWS deployment. No completion dates or percentages are established.",
+            "Technology choices should follow business requirements and evidence from future experiments, with complexity introduced only when justified.",
+            "The portfolio shares eight genuine original notebook photographs supplied by Saleh. They document requirements, system architecture, engineering principles, specialized agents, model selection, memory and tool calling, and AWS exploration. These are working design notes, not evidence of implemented capabilities or finalized technology choices.",
+        ],
+        "security_and_reliability": [
+            "Human oversight, evidence-backed processing, bounded agent permissions and deterministic validation are design principles, not verified security controls.",
+            "The intended scope is application preparation and human review, not autonomous loan approval, rejection, credit scoring, financial transactions or disbursement.",
+            "Development and testing are planned around synthetic data and authorized mock integrations; real customer data and unauthorized banking access are excluded.",
+        ],
+        "testing_and_quality": [
+            "Evaluation is planned before final technology selection, including document extraction, retrieval, model behavior and orchestration reliability.",
+            "No technology benchmark has yet been executed. Numerical targets, example business rules and hypothetical dashboard figures in the background analysis are proposals or illustrations, not achieved results.",
+        ],
+        "limitations": [
+            "FinAgent AI is in the design and pre-implementation phase, not a completed, commercially deployed or production-ready financial platform.",
+            "The proposed stack is subject to requirements, experimentation and trade-off analysis; do not present proposed technologies as implemented experience in this project.",
+            "No measured efficiency savings, extraction accuracy, business adoption, production performance, regulatory compliance or certification is established.",
+            "Institutional policies, workload requirements, representative datasets and regulatory classification remain open dependencies.",
+        ],
+        "retrieval_terms": ["finagent", "finagent ai", "fin agent ai", "financial application", "financial application processing", "loan application", "loan application preparation", "financial technology", "fintech", "business domain analysis", "requirements engineering", "problem decomposition", "system design", "engineering notebook", "architecture exploration", "pre implementation", "proposed technologies", "LangGraph", "Amazon Bedrock", "AWS Step Functions", "multi agent systems", "document intelligence", "human oversight", "workflow orchestration"],
+    },
     "repopilot-ai": {
         "title": "RepoPilot AI",
         "repository_created": "2026-09-22",

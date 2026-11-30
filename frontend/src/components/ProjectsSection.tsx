@@ -3,6 +3,7 @@ import { ArrowIcon, HomeButton } from './Icons';
 import { useRef } from 'react';
 import type { ContentStatus } from '../hooks/usePortfolioData';
 import type { Project } from '../types';
+import { slugify } from '../data/projects';
 
 export function ProjectsSection({ projects, status, onBackHome }: { projects: Project[]; status: ContentStatus; onBackHome: () => void }) {
   const rail = useRef<HTMLDivElement>(null);
@@ -21,8 +22,12 @@ export function ProjectsSection({ projects, status, onBackHome }: { projects: Pr
           {projects.map((project, index) => 
           <a className="project-card" key={project.id} href={`/projects/${slugify(project.name)}`} aria-label={`View ${project.name} project`}>
             <div>
-              <p className="project-number">{String(index + 1).padStart(2, '0')}</p>
+              <div className="project-card-topline">
+                <p className="project-number">{String(index + 1).padStart(2, '0')}</p>
+                {project.status && <span className="project-status">{project.status}</span>}
+              </div>
               <h3>{project.name}</h3>
+              {project.status && <p className="project-card-category">{project.category} · {project.year}</p>}
               <p>{project.description[0]}</p>
             </div>
             <div className="project-footer">
@@ -35,8 +40,4 @@ export function ProjectsSection({ projects, status, onBackHome }: { projects: Pr
       <HomeButton onClick={onBackHome} />
     </section>
   );
-}
-
-function slugify(value: string) {
-  return value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 }

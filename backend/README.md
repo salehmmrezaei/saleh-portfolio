@@ -28,6 +28,11 @@ demo reads authorized PostgreSQL records but disables rental mutations and live
 model calls. MediFlow's public demo runs in browser memory without AWS/OpenAI
 calls; its authenticated Doctor Workspace uses the full serverless workflow.
 
+FinAgent AI is an independent project in design and pre-implementation. Its
+knowledge distinguishes current requirements and architecture work from proposed
+technologies, future implementation and eventual AWS deployment. It has a source
+repository but no public demo, achieved benchmarks or verified compliance claims.
+
 ## Validate locally
 
 From `backend/`, with `requirements-dev.txt` installed in your Python environment:
@@ -87,6 +92,9 @@ follow-ups:
 - Can Casa's public demo make a booking or send a message?
 - Compare MediFlow AI and AI Rental Agent.
 - Which projects have live demos?
+- What is FinAgent AI, and what stage is it at?
+- Has FinAgent AI implemented LangGraph or Amazon Bedrock yet?
+- Can FinAgent AI approve a loan? Where can I find its repository?
 - What AWS and backend skills has Saleh demonstrated in these projects?
 
 Check correct demo/source URLs, the distinction between demo and normal mode,

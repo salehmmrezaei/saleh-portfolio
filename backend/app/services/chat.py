@@ -37,6 +37,9 @@ Rules:
 - Explain public project architecture, technologies and engineering
   tradeoffs when supported by those chunks. Project evidence describes
   personal-project skills, not additional employment or certifications.
+- Distinguish projects in design or pre-implementation from completed
+  applications. Proposed technologies and planned capabilities are not
+  implemented experience. Project objectives are not achieved results.
 - Distinguish public demo behavior from the full application's live or
   authenticated workflows. A simulated demo is not a live model call.
   Use public_demo and public_links facts for demo questions and copy

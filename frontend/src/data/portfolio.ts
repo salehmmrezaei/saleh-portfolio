@@ -2,6 +2,7 @@ import type { Education, Experience, Project, SkillCategory } from '../types';
 import { projectDetails } from './projects';
 
 const PROJECT_NAMES: Record<string, string> = {
+  'finagent-ai': 'FinAgent AI',
   'mediflow-ai': 'MediFlow AI',
   'repopilot-ai': 'RepoPilot AI',
   'ai-rental-agent': 'AI Rental Agent',
@@ -22,8 +23,11 @@ export const projects: Project[] = Object.values(projectDetails).map(
         .map((word) => word[0].toUpperCase() + word.slice(1))
         .join(' '),
     skills: details.coreStack ?? [],
-    url: `https://github.com/salehmmrezaei/${details.slug}`,
-    description: [details.overview, ...details.outcomes],
+    url: details.sourceCodeUrl,
+    description: [details.cardDescription ?? details.overview, ...(details.outcomes ?? [])],
+    status: details.status,
+    category: details.category,
+    year: details.year,
   }),
 );
 
@@ -108,50 +112,109 @@ export const educations: Education[] = [
 export const skills: SkillCategory[] = [
   {
     id: 1,
-    title: 'LLM & Generative AI',
+    title: 'AI & Retrieval',
     skills: [
+      'OpenAI Agents SDK',
+      'OpenAI Responses API',
       'RAG',
+      'Hybrid Retrieval',
+      'pgvector',
+      'Structured Outputs',
       'LangChain',
-      'AI Agents',
-      'Prompt Engineering',
       'LLM Evaluation',
-      'Vector Databases',
+      'Faster-Whisper',
+      'Ollama',
     ],
     description:
-      'Building retrieval, agentic, and evaluation pipelines for production AI.',
+      'Tool-based assistants, evidence-linked answers, hybrid search, and local speech and language models.',
     featured: true,
   },
   {
     id: 2,
-    title: 'Backend & Production',
+    title: 'Backend & Data',
     skills: [
       'Python',
       'FastAPI',
-      'REST APIs',
-      'Docker',
+      'Pydantic',
+      'PostgreSQL',
+      'SQLAlchemy',
+      'Alembic',
       'Redis',
       'Celery',
-      'PostgreSQL',
-      'AWS',
     ],
     description:
-      'APIs, asynchronous workloads, containerized services, and scalable infrastructure.',
+      'Typed APIs, relational data, migrations, durable background jobs, and transactional application workflows.',
     featured: false,
   },
   {
     id: 3,
-    title: 'Machine Learning & Data',
-    skills: ['PyTorch', 'Scikit-learn', 'Pandas', 'NumPy', 'SQL', 'ETL'],
+    title: 'AWS & Workflows',
+    skills: [
+      'AWS Lambda',
+      'Step Functions',
+      'DynamoDB',
+      'Cognito',
+      'API Gateway',
+      'AWS SAM',
+      'CloudWatch',
+      'Secrets Manager',
+      'EventBridge',
+    ],
     description:
-      'Experimentation, evaluation, data processing, and model-driven applications.',
+      'Serverless APIs, asynchronous drafting, conditional writes, and scheduled recovery in MediFlow AI.',
     featured: false,
   },
   {
     id: 4,
-    title: 'Full-Stack & Workflow',
-    skills: ['React', 'TypeScript', 'Git', 'CI'],
+    title: 'Machine Learning & Research',
+    skills: [
+      'PyTorch',
+      'Transformers',
+      'scikit-learn',
+      'XGBoost',
+      'LightGBM',
+      'PySpark',
+      'Gymnasium',
+      'Pandas',
+      'NumPy',
+      'Reinforcement Learning',
+    ],
     description:
-      'Enough frontend and engineering tooling to ship complete AI products.',
+      'Multilingual NLP, reinforcement learning, time-series forecasting, and Spark-based model evaluation.',
+    featured: false,
+  },
+  {
+    id: 5,
+    title: 'Frontend & Interaction',
+    skills: [
+      'React',
+      'TypeScript',
+      'Vite',
+      'Tailwind CSS',
+      'Zod',
+      'Server-Sent Events',
+      'MediaRecorder API',
+    ],
+    description:
+      'Role-specific workspaces, streamed progress, browser audio capture, and explicit review interfaces.',
+    featured: false,
+  },
+  {
+    id: 6,
+    title: 'Engineering & Quality',
+    skills: [
+      'Docker',
+      'Docker Compose',
+      'GitHub Actions',
+      'pytest',
+      'Vitest',
+      'Playwright',
+      'React Testing Library',
+      'Ruff',
+      'mypy',
+    ],
+    description:
+      'Reproducible environments, API and component tests, browser journeys, static checks, and CI.',
     featured: false,
   },
 ];

@@ -90,6 +90,42 @@
   color: var(--text-secondary);
 }
 
+.project-card-topline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+}
+
+.project-status {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  width: fit-content;
+  padding: .45rem .7rem;
+  border: 1px solid rgba(255, 123, 80, .4);
+  border-radius: 99px;
+  color: var(--accent-hover);
+  background: rgba(255, 123, 80, .06);
+  font: 400 .875rem/1.3 'DM Mono', monospace;
+}
+
+.project-status::before {
+  width: .4rem;
+  height: .4rem;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: currentColor;
+  content: '';
+}
+
+.project-card .project-card-category {
+  margin: .65rem 0 1rem;
+  color: var(--text-secondary);
+  font: 400 .875rem/1.6 'DM Mono', monospace;
+}
+
 .project-card .tags span {
   border-color: var(--border);
   color: var(--text-secondary);
@@ -582,6 +618,12 @@
   .project-controls { display: flex; justify-content: flex-end; gap: .5rem; margin: 1rem 0 .25rem; }
   .project-rail { grid-auto-columns: 86vw; margin-top: 0; }
   .project-card { min-height: 235px; }
+  .project-card:has(.project-status) .project-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  .project-card:has(.project-status) .project-footer .tags { width: 100%; }
   .project-detail { width: 100%; padding: 2rem 1.25rem 4rem; }
   .project-detail-nav { margin: -2rem -1.25rem 0; padding-inline: 1.25rem; }
   .project-detail-nav-links { gap: .85rem; }

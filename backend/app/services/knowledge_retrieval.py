@@ -563,7 +563,23 @@ def retrieve_knowledge(
         exact_context = [
             result for result in project_catalog(section=section)
             if result.candidate.source_key in project_keys
-        ][:max(limit, 0)]
+        ]
+
+        # Projects still in design may have source links but no public
+        # demo. Retrieve their explicit availability instead of guessing
+        # a demo URL from unrelated architecture evidence.
+        without_demo = tuple(
+            key for key in project_keys
+            if not PROJECT_KNOWLEDGE[key].get("public_demo")
+        )
+
+        if section == "public_demo" and without_demo:
+            exact_context.extend(
+                result for result in project_catalog(section="public_links")
+                if result.candidate.source_key in without_demo
+            )
+
+        exact_context = exact_context[:max(limit, 0)]
 
     if project_keys:
         source_type = "project"

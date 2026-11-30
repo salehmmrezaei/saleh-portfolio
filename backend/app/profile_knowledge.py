@@ -12,7 +12,11 @@ PROFILE_KNOWLEDGE = {
             "an AWS serverless healthcare workflow prototype with doctor review, "
             "and AI Rental Agent (Casa), a full-stack rental platform with "
             "role-scoped assistants and transactional rental workflows. Both have "
-            "public demos with fictional data and simulated AI responses."
+            "public demos with fictional data and simulated AI responses. "
+            "FinAgent AI is a separate ongoing independent project exploring financial "
+            "application processing, currently in requirements analysis, system design "
+            "and pre-implementation planning; its proposed technologies are not "
+            "completed integrations and it has no live demo."
         ),
     },
     "experience": [
@@ -124,6 +128,7 @@ PROFILE_KNOWLEDGE = {
             "Retrieval-Augmented Generation (RAG)",
             "Embedding-based and hybrid retrieval",
             "Vector databases and pgvector",
+            "PostgreSQL full-text and pgvector hybrid retrieval with reciprocal rank fusion (RepoPilot AI)",
             "LangChain",
             "AI agent workflows",
             "OpenAI Agents SDK and role-specific tool calling (AI Rental Agent / Casa)",
@@ -132,11 +137,12 @@ PROFILE_KNOWLEDGE = {
             "Human-reviewed AI drafts and explicitly confirmed agent actions",
             "Prompt orchestration and structured extraction",
             "LLM and retrieval evaluation",
-            "Local LLM inference with Ollama",
+            "Faster-Whisper transcription and local LLM inference with Ollama (Voice Notes AI)",
         ],
         "backend_and_production": [
             "Python",
             "FastAPI",
+            "Pydantic schema validation and structured outputs",
             "REST APIs",
             "PostgreSQL",
             "Redis",
@@ -158,7 +164,7 @@ PROFILE_KNOWLEDGE = {
             "DynamoDB conditional writes and durable workflow state",
             "Amazon Cognito authorization code flow with PKCE",
             "AWS SAM and CloudFormation infrastructure as code",
-            "AWS Secrets Manager, CloudWatch and scheduled recovery",
+            "AWS Secrets Manager, CloudWatch and EventBridge scheduled recovery (MediFlow AI)",
             "Vercel React/FastAPI deployment (Casa public demo)",
             "Neon PostgreSQL pooling and SQLAlchemy NullPool",
             "Shared serverless visitor/chat state and PostgreSQL rate limits",
@@ -168,6 +174,9 @@ PROFILE_KNOWLEDGE = {
             "PyTorch",
             "Hugging Face Transformers",
             "scikit-learn",
+            "XGBoost and LightGBM (time-series forecasting)",
+            "Apache Spark, PySpark and Spark MLlib (news popularity prediction)",
+            "Gymnasium (reinforcement learning experiments)",
             "Pandas",
             "NumPy",
             "SQL",
@@ -185,8 +194,12 @@ PROFILE_KNOWLEDGE = {
             "Frontend/backend integration",
             "Docker Compose",
             "Vite and React Router",
+            "Tailwind CSS (Casa)",
+            "Zod validation and server-sent events (RepoPilot AI)",
+            "MediaRecorder API (Voice Notes AI)",
             "React patient-context isolation and request cancellation (MediFlow AI)",
             "pytest, Vitest, React Testing Library and Playwright",
+            "Ruff and mypy (RepoPilot AI)",
             "Deterministic public demos separated from live AI workflows",
         ],
         "algorithms_and_problem_solving": [
