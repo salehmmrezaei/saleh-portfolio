@@ -72,7 +72,6 @@ export function NotebookGallery({ items, documents = [] }: NotebookGalleryProps)
               </figure>
             ))}
           </div>
-          <p className="notebook-gallery-hint">Open a photograph to explore the details.</p>
         </>
       )}
       {documents.length > 0 && (
