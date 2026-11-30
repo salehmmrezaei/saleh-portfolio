@@ -37,12 +37,10 @@ export interface ProjectDetails {
   };
   exploration?: {
     questions: string[];
-    principle: string;
   };
   roadmap?: {
     current: string[];
     upcoming: string[];
-    note: string;
   };
 }
 
@@ -96,7 +94,7 @@ export const projectDetails: Record<string, ProjectDetails> = {
     approach: {
       description: 'My approach begins with understanding the business domain rather than immediately selecting technologies. I study the operational challenges, analyze functional and non-functional requirements, define the problem and decompose it into manageable engineering components. I then explore architectural alternatives, evaluate technologies and consider their trade-offs before moving toward implementation.',
       steps: ['Business understanding', 'Requirements analysis', 'Problem decomposition', 'System design', 'Technology evaluation', 'Implementation planning'],
-      philosophy: 'Understand the business. Define the problem. Design the right solution.',
+      philosophy: 'Understand the business.\nDefine the problem.\nDesign the right solution.',
     },
     notebook: {
       title: 'Behind the Architecture',
@@ -195,12 +193,10 @@ export const projectDetails: Record<string, ProjectDetails> = {
         'Which technologies best fit the business requirements?',
         'How can human oversight be incorporated into intelligent workflows?',
       ],
-      principle: 'AI should provide intelligence. Deterministic software should provide control. Humans should retain decision-making authority.',
     },
     roadmap: {
       current: ['Business domain exploration', 'Requirements analysis', 'System design and architectural planning'],
       upcoming: ['Technology evaluation and experimentation', 'Prototype development', 'System implementation', 'Testing and evaluation', 'AWS deployment'],
-      note: 'FinAgent AI is an evolving engineering project. Its architecture and implementation will continue to be refined through research, experimentation and practical development.',
     },
   },
   'mediflow-ai': {

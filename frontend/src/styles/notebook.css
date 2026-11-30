@@ -162,8 +162,7 @@
   line-height: 1.7;
 }
 
-.notebook-card-copy time,
-.notebook-gallery-hint {
+.notebook-card-copy time {
   color: var(--text-secondary);
   font-size: .875rem;
   line-height: 1.7;

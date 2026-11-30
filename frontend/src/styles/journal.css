@@ -164,9 +164,10 @@
   padding: .4rem 0 .4rem 1.5rem;
   border-left: 2px solid var(--accent);
   font-size: clamp(1.35rem, 3vw, 2.2rem);
-  font-weight: 500;
+  font-weight: 700;
   line-height: 1.5;
   letter-spacing: -.035em;
+  white-space: pre-line;
 }
 
 .journal-notebook h2 {
@@ -195,17 +196,6 @@
 .journal-questions li::marker,
 .journal-roadmap li::marker {
   color: var(--accent);
-}
-
-.journal-principle {
-  max-width: 850px;
-  margin: 2rem 0 1rem;
-  padding: 1.5rem;
-  border: 1px solid var(--border-hover);
-  background: rgba(174, 200, 191, .04);
-  color: var(--text-primary);
-  font-size: clamp(1.1rem, 2vw, 1.35rem);
-  line-height: 1.8;
 }
 
 .journal-roadmap {
@@ -246,11 +236,6 @@
 
 .journal-roadmap li + li {
   margin-top: .5rem;
-}
-
-.project-detail-section .journal-evolving-note {
-  margin-top: 2rem;
-  margin-bottom: 0;
 }
 
 @media (max-width: 900px) {

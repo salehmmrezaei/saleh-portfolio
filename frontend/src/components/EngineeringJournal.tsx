@@ -34,8 +34,6 @@ export function EngineeringJournal({ details }: { details: ProjectDetails }) {
           <ul className="journal-questions">
             {exploration.questions.map((question) => <li key={question}>{question}</li>)}
           </ul>
-          <blockquote className="journal-principle">{exploration.principle}</blockquote>
-          <p className="journal-caption">The intended platform supports application preparation and human review. Lending decisions remain with authorized professionals.</p>
         </section>
       )}
 
@@ -52,7 +50,6 @@ export function EngineeringJournal({ details }: { details: ProjectDetails }) {
               <ol>{roadmap.upcoming.map((step) => <li key={step}>{step}</li>)}</ol>
             </div>
           </div>
-          <p className="journal-description journal-evolving-note">{roadmap.note}</p>
         </section>
       )}
     </>
