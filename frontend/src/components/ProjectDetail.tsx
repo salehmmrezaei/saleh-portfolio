@@ -107,7 +107,6 @@ export function ProjectDetail({ project, projectIndex, projects, onNavigate, onB
               <div className="project-objectives">
                 <p className="journal-label">Intended objectives</p>
                 <ul>{details.objectives.map((objective) => <li key={objective}>{objective}</li>)}</ul>
-                <p className="journal-caption">Project objectives; outcomes have not yet been measured.</p>
               </div>
             )}
           </section>
