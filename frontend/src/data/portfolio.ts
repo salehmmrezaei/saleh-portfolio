@@ -165,41 +165,6 @@ export const skills: SkillCategory[] = [
     featured: false,
   },
   {
-    id: 4,
-    title: 'Machine Learning & Research',
-    skills: [
-      'PyTorch',
-      'Transformers',
-      'scikit-learn',
-      'XGBoost',
-      'LightGBM',
-      'PySpark',
-      'Gymnasium',
-      'Pandas',
-      'NumPy',
-      'Reinforcement Learning',
-    ],
-    description:
-      'Multilingual NLP, reinforcement learning, time-series forecasting, and Spark-based model evaluation.',
-    featured: false,
-  },
-  {
-    id: 5,
-    title: 'Frontend & Interaction',
-    skills: [
-      'React',
-      'TypeScript',
-      'Vite',
-      'Tailwind CSS',
-      'Zod',
-      'Server-Sent Events',
-      'MediaRecorder API',
-    ],
-    description:
-      'Role-specific workspaces, streamed progress, browser audio capture, and explicit review interfaces.',
-    featured: false,
-  },
-  {
     id: 6,
     title: 'Engineering & Quality',
     skills: [

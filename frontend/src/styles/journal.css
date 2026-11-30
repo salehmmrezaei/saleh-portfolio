@@ -125,14 +125,6 @@
   font-size: .875rem;
 }
 
-.project-detail-section .journal-caption {
-  max-width: var(--project-text-column);
-  margin-bottom: 0;
-  color: var(--text-secondary);
-  font-size: .875rem;
-  line-height: 1.7;
-}
-
 .journal-process {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

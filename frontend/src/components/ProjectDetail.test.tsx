@@ -19,7 +19,6 @@ describe('ProjectDetail', () => {
     }
     expect(screen.getByText('Current focus')).toBeInTheDocument();
     expect(screen.getByText('Upcoming phases')).toBeInTheDocument();
-    expect(screen.getByText(/outcomes have not yet been measured/)).toBeInTheDocument();
     expect(screen.queryByText('Notebook photographs to follow')).not.toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Open Business problem & project requirements' })).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Open Exploring an AWS architecture' })).toBeInTheDocument();
