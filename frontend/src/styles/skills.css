@@ -1,35 +1,41 @@
 .skills-section {
-  max-width: 1060px;
+  max-width: 1280px;
   height: auto;
   min-height: 100svh;
-  padding-top: 4.5rem;
-  padding-bottom: 4.5rem;
+  padding-top: clamp(3.5rem, 7svh, 4rem);
+  padding-bottom: clamp(2.5rem, 5svh, 3rem);
 }
 
 .skills-section .section-heading h2 {
-  margin: .75rem 0 .45rem;
-  font-size: clamp(2.3rem, 4vw, 3.8rem);
+  margin: .55rem 0 .4rem;
+  font-size: clamp(2.1rem, 3vw, 2.8rem);
+  line-height: 1.15;
   letter-spacing: -.07em;
 }
 
 .skills-intro {
-  max-width: 45rem;
+  max-width: 56rem;
   margin: 0;
   color: #69716f;
-  font-size: clamp(1rem, 1.5vw, 1.15rem);
-  line-height: 1.7;
+  font-size: 1rem;
+  line-height: 1.5;
 }
 
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
-  margin-top: 2.5rem;
+  gap: .75rem;
+  margin-top: 1.25rem;
 }
 
 .skill-category {
   min-width: 0;
-  padding: 1.55rem 1.8rem 1.45rem;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: start;
+  align-items: baseline;
+  column-gap: .65rem;
+  padding: 1rem 1.15rem;
   border: 1px solid #d2d6d4;
   border-radius: 20px;
   background: rgba(255, 255, 255, .46);
@@ -47,42 +53,56 @@
   margin: 0;
   color: #111;
   font: .875rem 'DM Mono', monospace;
+  line-height: 1.25;
 }
 
 .skill-category h3 {
-  margin: .8rem 0 .85rem;
+  margin: 0;
   color: #080808;
-  font-size: clamp(1.35rem, 2vw, 1.7rem);
+  font-size: clamp(1.2rem, 1.65vw, 1.4rem);
+  line-height: 1.25;
   letter-spacing: -.06em;
 }
 
 .skill-category-tags {
+  grid-column: 1 / -1;
   display: flex;
   flex-wrap: wrap;
-  gap: .45rem;
+  gap: .35rem;
+  margin-top: .75rem;
 }
 
 .skill-category-tags span {
   max-width: 100%;
-  padding: .42rem .72rem;
+  padding: .25rem .6rem;
   border: 1px solid #d0d3d1;
   border-radius: 99px;
   color: #242725;
   font-size: .875rem;
-  line-height: 1.4;
+  line-height: 1.35;
   overflow-wrap: anywhere;
 }
 
 .skill-category-description {
-  margin: 1.05rem 0 0;
+  grid-column: 1 / -1;
+  margin: .65rem 0 0;
   color: #1d211f;
   font-size: 1rem;
-  line-height: 1.65;
+  line-height: 1.45;
+}
+
+@media (min-width: 900px) and (max-height: 700px) {
+  .skills-section { padding-top: 3.25rem; padding-bottom: 1.25rem; }
+  .skills-section .section-heading h2 { margin-block: .35rem; font-size: clamp(2rem, 3vw, 2.4rem); }
+  .skills-grid { gap: .6rem; margin-top: .875rem; }
+  .skill-category { padding-block: .75rem; }
+  .skill-category-tags { row-gap: .25rem; margin-top: .5rem; }
+  .skill-category-description { margin-top: .5rem; line-height: 1.4; }
 }
 
 @media (max-width: 700px) {
-  .skills-section { padding-bottom: 5rem; }
-  .skills-grid { grid-template-columns: 1fr; margin-top: 2.25rem; }
+  .skills-section { padding-top: 4.5rem; padding-bottom: 3rem; }
+  .skills-grid { grid-template-columns: 1fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {
